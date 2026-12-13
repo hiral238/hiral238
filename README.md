@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="hirr-banner.png" width="100%" alt="HIRR Profile Banner">
+</p>
 # Hey, I'm HIRR 👋
 
 ### Business × Technology × Research
