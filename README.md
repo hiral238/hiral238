@@ -1,48 +1,74 @@
-## Hi there 👋
 
-<!--# HIRR | Business × Technology
+# Hey, I'm HIRR 👋
 
-### Turning curiosity into insights, and insights into action.
+### Business × Technology × Research
 
-Hi! I'm Hiral Baria, a B.Tech Computer Science student interested in the intersection of business, technology, research and data.
+I'm a B.Tech Computer Science Engineering student interested in understanding business problems, analysing data, researching markets, and exploring technology-driven solutions.
 
-I'm exploring how businesses make decisions, how people behave as consumers, and how technology can solve practical problems.
-
-### What I'm interested in
-
-- 📊 Business Analysis & Business Intelligence
-- 🔎 Market Research & Consumer Insights
-- 💡 Business Strategy & Problem Solving
-- 💻 Technology & Digital Product Development
-- 📈 Data-driven decision making
-
-### Tools & Technologies
-
-- **Data:** Microsoft Excel, Power BI (learning)
-- **Programming:** HTML, CSS, JavaScript
-- **Research:** Market research, competitor analysis, consumer behaviour research
-
-### Featured Projects
-
-| Project | Focus | Status |
-|---|---|---|
-| Spendly | Expense & Finance Management | In development |
-| Business Performance Analytics | Business Intelligence & Data Analysis | In development |
-| Market Research | Consumer Insights & Competitor Analysis | Planned |
-
-### Currently Working On
-
-- Building practical Business Analytics projects.
-- Developing my analytical and research skills.
-- Learning tools used by Business Analysts.
-- Creating solutions that connect business needs with technology.
-
-### Let's Connect
-
-- Instagram: [@hirr.unscripted](https://www.instagram.com/hirr.unscripted)
+I enjoy connecting data with human behaviour to discover meaningful insights and support better business decisions.
 
 ---
 
-*Curious mind. Analytical thinking. Creative execution.*
+## ✦ About Me
 
-**HIRR — Business × Technology**
+- 🎓 B.Tech CSE Student
+- 📊 Interested in Business Analysis & Data Analytics
+- 🔍 Exploring Market and Consumer Research
+- 💡 Interested in Business Strategy and Problem Solving
+- 🌱 Currently developing my analytical and technical skills
+- 🎯 Looking for Internship Opportunities
+
+---
+
+## ✦ My Focus Areas
+
+- Business Analysis
+- Data Analytics
+- Market Research
+- Consumer Insights
+- Business Intelligence
+- Strategic Thinking
+
+---
+
+## ✦ Tools & Technologies
+
+**Currently Learning / Exploring**
+
+- Microsoft Excel
+- Power BI
+- Python
+- SQL
+- HTML & CSS
+- JavaScript
+- Git & GitHub
+
+---
+
+## ✦ Featured Projects
+
+| Project | Description | Status |
+|---|---|---|
+| Spendly | Expense Management System | In Progress |
+| Business Performance Analytics | Business data analysis and visualization | In Progress |
+| Market Research | Consumer and competitor research | Planned |
+
+---
+
+## ✦ Beyond Technology
+
+I love exploring new ideas, understanding people, photography, storytelling, and discovering different perspectives.
+
+I believe curiosity is one of the most valuable tools for learning.
+
+---
+
+## ✦ Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: Add your LinkedIn URL
+- Email: Add your professional email
+
+---
+
+*"Stay curious. Think critically. Build meaningfully."*
