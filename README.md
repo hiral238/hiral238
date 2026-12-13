@@ -65,9 +65,9 @@ I believe curiosity is one of the most valuable tools for learning.
 
 ## ✦ Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your professional email
+- GitHub: https://github.com/hiral238
+- LinkedIn: https://www.linkedin.com/in/hiralben-h-520710420
+- Email: bariahira238@gmail.com
 
 ---
 
